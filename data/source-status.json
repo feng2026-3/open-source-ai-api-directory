@@ -1,227 +1,227 @@
 {
-  "generated_at": "2026-12-14T22:58:48.866Z",
+  "generated_at": "2026-12-21T13:17:28.690Z",
   "note": "HTTP reachability only; this does not establish API uptime, model availability or service quality.",
   "sources": {
     "openai": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:33.162Z",
+      "checked_at": "2026-12-21T13:17:12.004Z",
       "checked_url": "https://status.openai.com/"
     },
     "anthropic": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:34.080Z",
+      "checked_at": "2026-12-21T13:17:12.892Z",
       "checked_url": "https://status.anthropic.com/"
     },
     "google-ai": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:34.204Z",
+      "checked_at": "2026-12-21T13:17:13.092Z",
       "checked_url": "https://status.cloud.google.com/"
     },
     "mistral": {
       "result": "HTTP 403",
       "http_status": 403,
-      "checked_at": "2026-12-14T22:58:34.260Z",
+      "checked_at": "2026-12-21T13:17:13.196Z",
       "checked_url": "https://status.mistral.ai/"
     },
     "cohere": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:34.359Z",
+      "checked_at": "2026-12-21T13:17:13.317Z",
       "checked_url": "https://status.cohere.com/"
     },
     "huggingface": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:34.895Z",
+      "checked_at": "2026-12-21T13:17:13.887Z",
       "checked_url": "https://status.huggingface.co/"
     },
     "ollama": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:35.244Z",
+      "checked_at": "2026-12-21T13:17:14.357Z",
       "checked_url": "https://docs.ollama.com/"
     },
     "llamacpp": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:35.392Z",
+      "checked_at": "2026-12-21T13:17:14.597Z",
       "checked_url": "https://github.com/ggml-org/llama.cpp"
     },
     "vllm": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:35.423Z",
+      "checked_at": "2026-12-21T13:17:14.677Z",
       "checked_url": "https://docs.vllm.ai/"
     },
     "modelscope": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:35.626Z",
+      "checked_at": "2026-12-21T13:17:14.896Z",
       "checked_url": "https://www.modelscope.cn/"
     },
     "groq": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:37.342Z",
+      "checked_at": "2026-12-21T13:17:16.752Z",
       "checked_url": "https://console.groq.com/docs"
     },
     "together": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:37.618Z",
+      "checked_at": "2026-12-21T13:17:17.079Z",
       "checked_url": "https://docs.together.ai/"
     },
     "fireworks": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:38.220Z",
+      "checked_at": "2026-12-21T13:17:17.695Z",
       "checked_url": "https://docs.fireworks.ai/"
     },
     "deepseek": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:38.345Z",
+      "checked_at": "2026-12-21T13:17:17.833Z",
       "checked_url": "https://api-docs.deepseek.com/"
     },
     "openrouter": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:38.607Z",
+      "checked_at": "2026-12-21T13:17:18.289Z",
       "checked_url": "https://openrouter.ai/docs"
     },
     "replicate": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:38.960Z",
+      "checked_at": "2026-12-21T13:17:18.652Z",
       "checked_url": "https://replicate.com/docs"
     },
     "cloudflare-workers-ai": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:39.039Z",
+      "checked_at": "2026-12-21T13:17:18.922Z",
       "checked_url": "https://developers.cloudflare.com/workers-ai/"
     },
     "aws-bedrock": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:39.114Z",
+      "checked_at": "2026-12-21T13:17:19.018Z",
       "checked_url": "https://docs.aws.amazon.com/bedrock/"
     },
     "azure-ai-foundry": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:39.431Z",
+      "checked_at": "2026-12-21T13:17:19.260Z",
       "checked_url": "https://learn.microsoft.com/azure/ai-foundry/"
     },
     "nvidia-nim": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:39.752Z",
+      "checked_at": "2026-12-21T13:17:19.556Z",
       "checked_url": "https://docs.nvidia.com/nim/"
     },
     "xai": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:39.962Z",
+      "checked_at": "2026-12-21T13:17:19.676Z",
       "checked_url": "https://docs.x.ai/docs"
     },
     "perplexity-api": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:40.525Z",
+      "checked_at": "2026-12-21T13:17:20.077Z",
       "checked_url": "https://docs.perplexity.ai/"
     },
     "baseten": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:40.803Z",
+      "checked_at": "2026-12-21T13:17:20.554Z",
       "checked_url": "https://docs.baseten.co/"
     },
     "cerebras": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:41.226Z",
+      "checked_at": "2026-12-21T13:17:21.099Z",
       "checked_url": "https://inference-docs.cerebras.ai/"
     },
     "coreweave": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:41.395Z",
+      "checked_at": "2026-12-21T13:17:21.294Z",
       "checked_url": "https://docs.coreweave.com/"
     },
     "deepinfra": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:41.469Z",
+      "checked_at": "2026-12-21T13:17:21.470Z",
       "checked_url": "https://deepinfra.com/docs"
     },
     "digitalocean": {
       "result": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-14T22:58:41.936Z",
+      "checked_at": "2026-12-21T13:17:21.849Z",
       "checked_url": "https://docs.digitalocean.com/products/gradient-ai/"
     },
     "featherless": {
       "result": "Check failed",
       "error": "Network or endpoint restriction",
-      "checked_at": "2026-12-14T22:58:42.187Z",
+      "checked_at": "2026-12-21T13:17:22.126Z",
       "checked_url": "https://docs.featherless.ai/"
     },
     "liquid": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:42.218Z",
+      "checked_at": "2026-12-21T13:17:22.201Z",
       "checked_url": "https://docs.liquid.ai/"
     },
     "moonshotai": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:42.610Z",
+      "checked_at": "2026-12-21T13:17:22.818Z",
       "checked_url": "https://platform.moonshot.ai/docs/"
     },
     "nebius": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:44.541Z",
+      "checked_at": "2026-12-21T13:17:24.722Z",
       "checked_url": "https://docs.nebius.com/"
     },
     "novita": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:44.706Z",
+      "checked_at": "2026-12-21T13:17:24.899Z",
       "checked_url": "https://novita.ai/docs"
     },
     "parasail": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:45.070Z",
+      "checked_at": "2026-12-21T13:17:25.271Z",
       "checked_url": "https://docs.parasail.io/"
     },
     "primeintellect": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:45.507Z",
+      "checked_at": "2026-12-21T13:17:25.746Z",
       "checked_url": "https://docs.primeintellect.ai/"
     },
     "reka": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:45.864Z",
+      "checked_at": "2026-12-21T13:17:26.151Z",
       "checked_url": "https://docs.reka.ai/"
     },
     "tencent-hunyuan": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:47.068Z",
+      "checked_at": "2026-12-21T13:17:26.843Z",
       "checked_url": "https://cloud.tencent.com/document/product/1729"
     },
     "zai": {
       "result": "Reachable",
       "http_status": 200,
-      "checked_at": "2026-12-14T22:58:48.424Z",
+      "checked_at": "2026-12-21T13:17:28.146Z",
       "checked_url": "https://docs.z.ai/"
     }
   }
